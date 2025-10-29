@@ -1,0 +1,4 @@
+node_modules/
+# logs are supposed to be added to gitignore but for example purposes I include them here
+.DS_Store
+.env
